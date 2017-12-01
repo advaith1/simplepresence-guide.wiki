@@ -1,4 +1,6 @@
 This is a guide than anyone (even if you don't know how to use the command line) can use to install and use SimplePresence!
+
+> 🚩Text like this is alternate instructions for advanced users.
 # Downloading
 > 🚩Advanced users: Instead of using GitHub Desktop, just install [Git](https://git-scm.com/downloads) and use `git clone`.  
 
