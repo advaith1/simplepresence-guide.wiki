@@ -20,6 +20,7 @@ Now you should have 1 or 2 assets:
 Now that you have uploaded your images and set a title, it's time to set up your Rich Presence. Go back to GitHub Desktop, and go to Repository > Show in Finder/Explorer. A Finder/File Explorer window should open at the SimplePresence directory. Duplicate the `config.json.example` file, then rename it to `config.json`.  
 Now, open config.json in a code editor.
 > ℹ️ Examples of code editors include [Atom](https://atom.io/) and [Visual Studio Code](https://code.visualstudio.com/).  
+
 You should see something like this:
 ![Original config.json](https://cdn.discordapp.com/attachments/252296452708106240/386041181123117064/Screen_Shot_2017-11-30_at_10.29.39_PM.png)
 First, set the `Client ID`. Go back to the Discord Developer Application page where you uploaded the images, and scroll to the top. You can find the Client ID here:
