@@ -9,3 +9,5 @@ To download SimplePresence, you will need to `clone` the repository. The simples
 # Title and Images
 First, create an application at Discord's [New App page](https://discordapp.com/developers/applications/me/create). Set the App Name to the title of your Rich Presence playing status. For example, if you want `Playing with discord`, set the app name to `with discord`. You don't need to set a Redirect URI, Description, or App Icon, just click Create App.
 ![New App screenshot](https://cdn.discordapp.com/attachments/252296452708106240/386019275078369280/Screen_Shot_2017-11-30_at_9.02.34_PM.png)
+Next, click Enable Rich Presence here:
+![Enable Rich Presence screenshot](https://cdn.discordapp.com/attachments/252296452708106240/386037025310244865/Screen_Shot_2017-11-30_at_10.09.22_PM.png)
