@@ -24,8 +24,6 @@ Now, open config.json in a code editor.
 You should see something like this:
 ![Original config.json](https://cdn.discordapp.com/attachments/252296452708106240/386041181123117064/Screen_Shot_2017-11-30_at_10.29.39_PM.png)
 First, set the `Client ID`. Go back to the Discord Developer Application page where you uploaded the images, and scroll to the top. You can find the Client ID here:
-![Client ID](https://cdn.discordapp.com/attachments/252296452708106240/386041811204046851/Screen_Shot_2017-11-30_at_10.31.55_PM.png)
-Line 18:
-```json
-"clientID": "385584841523068928"
-```
+![Client ID](https://cdn.discordapp.com/attachments/252296452708106240/386041811204046851/Screen_Shot_2017-11-30_at_10.31.55_PM.png)  
+Now, set the `details` and `state`. Below, you can see which is which:
+![example](https://cdn.discordapp.com/attachments/252296452708106240/386304588363464704/Screen_Shot_2017-12-01_at_3.56.22_PM.png)
