@@ -11,3 +11,9 @@ First, create an application at Discord's [New App page](https://discordapp.com/
 ![New App screenshot](https://cdn.discordapp.com/attachments/252296452708106240/386019275078369280/Screen_Shot_2017-11-30_at_9.02.34_PM.png)
 Next, click Enable Rich Presence here:
 ![Enable Rich Presence screenshot](https://cdn.discordapp.com/attachments/252296452708106240/386037025310244865/Screen_Shot_2017-11-30_at_10.09.22_PM.png)
+Now you can upload your images. Scroll down to this part:
+![Rich Presence Assets](https://cdn.discordapp.com/attachments/252296452708106240/386038070094331906/Screen_Shot_2017-11-30_at_10.17.18_PM.png)
+You must upload one Large image. However, a small image is optional. Name it whatever you want, then click Upload Asset.
+![Uploading Assets](https://cdn.discordapp.com/attachments/252296452708106240/386038556570943489/Screen_Shot_2017-11-30_at_10.18.31_PM.png)
+Now you should have 1 or 2 assets:
+![Uploading Assets](https://cdn.discordapp.com/attachments/252296452708106240/386038771340017666/Screen_Shot_2017-11-30_at_10.19.52_PM.png)
