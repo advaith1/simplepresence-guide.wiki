@@ -1,8 +1,6 @@
 This is a guide than anyone (even if you don't know how to use the command line) can use to install and use SimplePresence!
-
-> 🚩Text like this is alternate instructions for advanced users.
 # Downloading
-> 🚩Advanced users: Instead of using GitHub Desktop, just install [Git](https://git-scm.com/downloads) and use `git clone`.  
+> 🚩Advanced users: Instead of using GitHub Desktop, you can just install [Git](https://git-scm.com/downloads) and use `git clone`.  
 
 To download SimplePresence, you will need to `clone` the repository. The simplest way to do this, for beginners, is to use [GitHub Desktop](https://desktop.github.com/). Install it, then go to File > Clone Repository, then click the URL paste in `justdotJS/SimplePresence` in the URL field.
 ![github desktop screenshot](https://cdn.discordapp.com/attachments/252296452708106240/386019064558125057/Screen_Shot_2017-11-30_at_9.01.37_PM.png)
@@ -11,9 +9,12 @@ First, create an application at Discord's [New App page](https://discordapp.com/
 ![New App screenshot](https://cdn.discordapp.com/attachments/252296452708106240/386019275078369280/Screen_Shot_2017-11-30_at_9.02.34_PM.png)
 Next, click Enable Rich Presence here:
 ![Enable Rich Presence screenshot](https://cdn.discordapp.com/attachments/252296452708106240/386037025310244865/Screen_Shot_2017-11-30_at_10.09.22_PM.png)
+## Uploading Images
 Now you can upload your images. Scroll down to this part:
 ![Rich Presence Assets](https://cdn.discordapp.com/attachments/252296452708106240/386038070094331906/Screen_Shot_2017-11-30_at_10.17.18_PM.png)
 You must upload one Large image. However, a small image is optional. Name it whatever you want, then click Upload Asset.
 ![Uploading Assets](https://cdn.discordapp.com/attachments/252296452708106240/386038556570943489/Screen_Shot_2017-11-30_at_10.18.31_PM.png)
 Now you should have 1 or 2 assets:
 ![Uploading Assets](https://cdn.discordapp.com/attachments/252296452708106240/386038771340017666/Screen_Shot_2017-11-30_at_10.19.52_PM.png)
+# Setting Up SimplePresence
+Now that you have uploaded your images and set a title, it's time to set up your Rich Presence. Go back to GitHub Desktop, and go to Repository > Show in Finder/Explorer. A Finder/File Explorer window should open at the SimplePresence directory. Duplicate the `config.json.example` file, then rename it to `config.json`.  
