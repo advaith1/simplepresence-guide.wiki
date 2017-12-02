@@ -47,11 +47,12 @@ Now, run `npm i`.
 ![npm i](https://cdn.discordapp.com/attachments/252296452708106240/386659062235791371/Screen_Shot_2017-12-02_at_3.24.48_PM.png)  
 Now, SimplePresence should be fully set up. Run `npm run start` to launch SimplePresence.
 > ⚠️ If you get the error `Electron failed to install correctly`, try `npm install electron`, and do `npm run start` again.
+
 ![npm run start](https://cdn.discordapp.com/attachments/252296452708106240/386659926283517953/Screen_Shot_2017-12-02_at_3.28.22_PM.png)
 The SimplePresence window should look like this:
 ![SimplePresence Window](https://cdn.discordapp.com/attachments/252296452708106240/386660053064876032/Screen_Shot_2017-12-02_at_3.28.45_PM.png)  
 And when you check your playing status, it should look like this:
-![Rich presence playing status](https://cdn.discordapp.com/attachments/252296452708106240/386660053064876032/Screen_Shot_2017-12-02_at_3.28.45_PM.png)
+![Rich presence playing status](https://cdn.discordapp.com/attachments/252296452708106240/386662767186280448/Screen_Shot_2017-12-02_at_3.29.45_PM.png)
 
 # Updating SimplePresence
 > 🚩Advanced users: If you installed SimplePresence using command-line `git`, use `git pull` to update.
