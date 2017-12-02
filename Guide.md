@@ -31,3 +31,5 @@ Now, set the `details` and `state`. Below, you can see which is which:
 Now, its time to set up the `imageConfig`. Set the `smallKey` and `largeKey` to the names you used when you uploaded the images. In this example, `smallKey` is `discordcanary` and `largeKey` is `eyes`:
 ![small and large keys](https://cdn.discordapp.com/attachments/252296452708106240/386307081134800903/Screen_Shot_2017-12-01_at_4.06.15_PM.png)  
 > ℹ️ If you want no small image, set `smallKey` to `none`.
+# Setup
+Now, its time to set up SimplePresence. If you are on macOS, open Terminal. If you are on Windows, open PowerShell.
