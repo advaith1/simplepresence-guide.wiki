@@ -15,7 +15,7 @@ Now you can upload your images. Scroll down to this part:
 You must upload one Large image. However, a small image is optional. Name it whatever you want, then click Upload Asset.
 ![Uploading Assets](https://cdn.discordapp.com/attachments/252296452708106240/386038556570943489/Screen_Shot_2017-11-30_at_10.18.31_PM.png)
 Now you should have 1 or 2 assets:
-![Uploading Assets](https://cdn.discordapp.com/attachments/252296452708106240/386038771340017666/Screen_Shot_2017-11-30_at_10.19.52_PM.png)
+![Uploaded Assets](https://cdn.discordapp.com/attachments/252296452708106240/386307081134800903/Screen_Shot_2017-12-01_at_4.06.15_PM.png)
 # Setting Up SimplePresence
 Now that you have uploaded your images and set a title, it's time to set up your Rich Presence. Go back to GitHub Desktop, and go to Repository > Show in Finder/Explorer. A Finder/File Explorer window should open at the SimplePresence directory. Duplicate the `config.json.example` file, then rename it to `config.json`.  
 Now, open config.json in a code editor.
