@@ -1,4 +1,7 @@
 This is a guide than anyone (even if you don't know how to use the command line) can use to install and use SimplePresence!
+
+> ⚠️ If you get any errors that are not mentioned in this guide, please click [here](https://github.com/justdotJS/SimplePresence/wiki/faq) for a list of common errors. If you don't find your error, please join the [Discord Server](https://discord.gg/63fjHjF).
+
 # Downloading
 > 🚩Advanced users: Instead of using GitHub Desktop, you can just install [Git](https://git-scm.com/downloads) and use `git clone`.  
 
@@ -49,3 +52,14 @@ The SimplePresence window should look like this:
 ![SimplePresence Window](https://cdn.discordapp.com/attachments/252296452708106240/386660053064876032/Screen_Shot_2017-12-02_at_3.28.45_PM.png)  
 And when you check your playing status, it should look like this:
 ![Rich presence playing status](https://cdn.discordapp.com/attachments/252296452708106240/386660053064876032/Screen_Shot_2017-12-02_at_3.28.45_PM.png)
+
+# Updating SimplePresence
+To update SimplePresence, simply go to GitHub Desktop, and click this button:
+![Fetch origin](https://cdn.discordapp.com/attachments/252296452708106240/386661619276578817/Screen_Shot_2017-12-02_at_3.34.59_PM.png)
+> ℹ️ Don't worry, updating SimplePresence won't remove any of your settings.
+
+# Integrations and Customizations
+You have now completed the SimplePresence guide! However, SimplePresence has many features not covered in this guide. Use the links below to check them out:
+- [Integrations](https://github.com/justdotJS/SimplePresence/wiki/services)
+- [Packaging](https://github.com/justdotJS/SimplePresence/wiki/customization#easyrpc-as-a-package)
+- [Timestamps](https://github.com/justdotJS/SimplePresence/wiki/customization#using-timestamps)
