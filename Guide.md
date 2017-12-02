@@ -38,7 +38,7 @@ Now, its time to set up the `imageConfig`. Set the `smallKey` and `largeKey` to 
 In our example, this is our finished config.json:
 ![config](https://cdn.discordapp.com/attachments/252296452708106240/386656832917209091/Screen_Shot_2017-12-02_at_3.15.53_PM.png)
 
-# Setup
+## Setup
 Now, its time to set up SimplePresence. If you are on macOS, open Terminal. If you are on Windows, open PowerShell.  
 Now, go to the SimplePresence directory, using the `cd` command.
 > ℹ️ On macOS, this will look like `cd /Users/advaith/Documents/GitHub/SimplePresence`. On Windows, this will look like `cd C:\Users\advaith\Documents\GitHub\SimplePresence`.
