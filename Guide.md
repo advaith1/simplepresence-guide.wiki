@@ -31,5 +31,21 @@ Now, set the `details` and `state`. Below, you can see which is which:
 Now, its time to set up the `imageConfig`. Set the `smallKey` and `largeKey` to the names you used when you uploaded the images. In this example, `smallKey` is `discordcanary` and `largeKey` is `eyes`:
 ![small and large keys](https://cdn.discordapp.com/attachments/252296452708106240/386307081134800903/Screen_Shot_2017-12-01_at_4.06.15_PM.png)  
 > ℹ️ If you want no small image, set `smallKey` to `none`.
+
+In our example, this is our finished config.json:
+![config](https://cdn.discordapp.com/attachments/252296452708106240/386656832917209091/Screen_Shot_2017-12-02_at_3.15.53_PM.png)
+
 # Setup
-Now, its time to set up SimplePresence. If you are on macOS, open Terminal. If you are on Windows, open PowerShell.
+Now, its time to set up SimplePresence. If you are on macOS, open Terminal. If you are on Windows, open PowerShell.  
+Now, go to the SimplePresence directory, using the `cd` command.
+> ℹ️ On macOS, this will look like `cd /Users/advaith/Documents/GitHub/SimplePresence`. On Windows, this will look like `cd C:\Users\advaith\Documents\GitHub\SimplePresence`.
+
+Now, run `npm i`.
+![npm i](https://cdn.discordapp.com/attachments/252296452708106240/386659062235791371/Screen_Shot_2017-12-02_at_3.24.48_PM.png)  
+Now, SimplePresence should be fully set up. Run `npm run start` to launch SimplePresence.
+> ⚠️ If you get the error `Electron failed to install correctly`, try `npm install electron`, and do `npm run start` again.
+![npm run start](https://cdn.discordapp.com/attachments/252296452708106240/386659926283517953/Screen_Shot_2017-12-02_at_3.28.22_PM.png)
+The SimplePresence window should look like this:
+![SimplePresence Window](https://cdn.discordapp.com/attachments/252296452708106240/386660053064876032/Screen_Shot_2017-12-02_at_3.28.45_PM.png)  
+And when you check your playing status, it should look like this:
+![Rich presence playing status](https://cdn.discordapp.com/attachments/252296452708106240/386660053064876032/Screen_Shot_2017-12-02_at_3.28.45_PM.png)
