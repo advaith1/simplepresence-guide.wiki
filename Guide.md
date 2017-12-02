@@ -54,6 +54,8 @@ And when you check your playing status, it should look like this:
 ![Rich presence playing status](https://cdn.discordapp.com/attachments/252296452708106240/386660053064876032/Screen_Shot_2017-12-02_at_3.28.45_PM.png)
 
 # Updating SimplePresence
+> 🚩Advanced users: If you installed SimplePresence using command-line `git`, use `git pull` to update.
+
 To update SimplePresence, simply go to GitHub Desktop, and click this button:
 ![Fetch origin](https://cdn.discordapp.com/attachments/252296452708106240/386661619276578817/Screen_Shot_2017-12-02_at_3.34.59_PM.png)
 > ℹ️ Don't worry, updating SimplePresence won't remove any of your settings.
