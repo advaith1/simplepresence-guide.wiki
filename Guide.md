@@ -43,6 +43,8 @@ Now, its time to set up SimplePresence. If you are on macOS, open Terminal. If y
 Now, go to the SimplePresence directory, using the `cd` command.
 > ℹ️ On macOS, this will look like `cd /Users/advaith/Documents/GitHub/SimplePresence`. On Windows, this will look like `cd C:\Users\advaith\Documents\GitHub\SimplePresence`.
 
+> ℹ️ You will need npm/node.js. To check if you have npm, run `npm -v`. If it returns an error, download node.js [here](https://nodejs.org/en/download).
+
 Now, run `npm i`.
 ![npm i](https://cdn.discordapp.com/attachments/252296452708106240/386659062235791371/Screen_Shot_2017-12-02_at_3.24.48_PM.png)  
 Now, SimplePresence should be fully set up. Run `npm run start` to launch SimplePresence.
